@@ -4,8 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Task Manager</title>
-    <!-- Custome Style -->
-    <link rel="stylesheet" href="css/style.css" />
 
     <!-- fontAwasome offline -->
     <link rel="stylesheet" href="fontawasome/css/all.css" />
@@ -30,6 +28,8 @@
 
     <!-- Bootstrap.bundle.min.js online -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <!-- Custome Style -->
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <!-- MARK: Header -->
@@ -39,12 +39,27 @@
     </header>
     <!-- MARK: Body -->
     <div class="body">
+      <!-- Side-Bar -->
       <nav class="side-bar">
         <div class="user-p">
           <img src="images/sardar.jpg" alt="" class="img-fluid" />
           <h4>Sardar</h4>
         </div>
+        <!-- Nav Links -->
+        <ul>
+          <li>
+            <a href="#">
+              <i class="fa fa-desktop" aria-hidden="true"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+        </ul>
       </nav>
+      <!-- Section 1 -->
+      <section class="section-1">
+        <h1>Wellcome</h1>
+        <p>#CodeWithSardar</p>
+      </section>
     </div>
   </body>
 </html>

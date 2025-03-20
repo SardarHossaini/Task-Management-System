@@ -17,7 +17,7 @@
   font-size: 20px;
   padding-left: 17px;
 }
-.u-name span{
+.u-name span {
   color: #127b8e;
 }
 .header i {
@@ -28,24 +28,55 @@
   color: #127b8e;
 }
 /***** Body *****/
-.user-p{
+/*** Side Bar ***/
+.user-p {
   text-align: center;
-  padding-left: 10px;
   padding-top: 25px;
 }
-.user-p img{
+.user-p img {
   width: 100px;
   border-radius: 50%;
 }
-.user-p h4{
+.user-p h4 {
   color: #ccc;
   padding: 5px 0;
 }
-.side-bar{
+.side-bar {
   width: 250px;
   height: 100vh;
   background: #262931;
 }
-.body{
+.body {
   display: flex;
+}
+/*** Nav Links ***/
+.side-bar ul {
+  margin-top: 20px;
+  list-style: none;
+  width: 100%;
+  padding-left: 0px !important;
+}
+.side-bar ul li {
+  padding: 15px 0px;
+  padding-left: 2rem;
+}
+.side-bar ul li:hover {
+  background-color: #127b8e;
+}
+.side-bar ul li a {
+  text-decoration: none;
+  color: #eee;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+/*** Section 1 ***/
+.section-1 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.section-1 h1 {
+  text-transform: uppercase;
 }
