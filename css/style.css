@@ -42,7 +42,7 @@
   padding: 5px 0;
 }
 .side-bar {
-  width: 240px;
+  width: 260px;
   height: 100vh;
   background: #262931;
   transition: 500ms width;
@@ -72,7 +72,6 @@
   text-decoration: none;
   color: #eee;
   cursor: pointer;
-  letter-spacing: 1px;
 }
 .side-bar ul li a i {
   display: inline-block;
@@ -82,13 +81,10 @@
 /*** Section 1 ***/
 .section-1 {
   width: 100%;
-  display: flex;
+  /* display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
-}
-.section-1 h1 {
-  text-transform: uppercase;
+  align-items: center; */
 }
 #navbtn {
   display: inline-block;

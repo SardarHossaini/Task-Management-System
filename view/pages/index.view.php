@@ -46,7 +46,7 @@
         </li>
         <li>
           <a href="#">
-            <i class="fa fa-power-off" aria-hidden="true"></i>
+            <i class="fa fa-sign-out" aria-hidden="true"></i>
             <span>Logout</span>
           </a>
         </li>
@@ -62,20 +62,26 @@
         </li>
         <li>
           <a href="#">
+            <i class="fa fa-users" aria-hidden="true"></i>
+            <span>Manage Users</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-plus" aria-hidden="true"></i>
+            <span>Create Task</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
             <i class="fa fa-tasks" aria-hidden="true"></i>
-            <span>My Task</span>
+            <span>All Tasks</span>
           </a>
         </li>
         <li>
           <a href="#">
             <i class="fa fa-bell" aria-hidden="true"></i>
             <span>Notification</span>
-          </a>
-        </li>
-        <li>
-          <a href="#">
-            <i class="fa fa-user" aria-hidden="true"></i>
-            <span>Profile</span>
           </a>
         </li>
         <li>
@@ -89,7 +95,5 @@
   </nav>
   <!-- Section 1 -->
   <section class="section-1">
-    <h1>Wellcome</h1>
-    <p>#CodeWithSardar</p>
   </section>
 </div>
