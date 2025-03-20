@@ -1,92 +1,27 @@
 * {
   padding: 0px;
   margin: 0px;
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  box-sizing: border-box;
+  font-family: Poppins;
 }
-/* ------------------------ Header ----------------------------- */
-#header {
-  padding: 0px;
-}
-.navbar {
-  background-color: #26a6a6;
-}
-#titlename {
-  text-decoration: none;
-  color: white;
-}
-.nav-link {
-  color: white !important;
-  margin: 0px 3px;
-  padding-top: 10px !important;
-  border-radius: 4px;
-}
-.nav-link:hover,
-#active {
-  color: #26a6a6 !important;
-  background-color: white;
-  border-radius: 4px;
-}
-.offcanvas {
-  text-align: center;
-  background-color: #448d8d !important;
-}
-.offcanvas-header {
-  border-bottom: 1px solid white;
-}
-.navbar-toggler:focus,
-.navbar-toggler:active {
-  outline: none;
-}
-.navbar-toggler,
-.btn-close {
-  background-color: white !important;
-}
-.baner {
-  height: 92.3vh;
-  width: 100%;
-  background-image: url("../images/4.jpg");
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-}
-.back {
-  width: inherit;
-  height: inherit;
-  background-color: rgba(30, 30, 30, 0.15);
-}
-.inner {
-  width: inherit;
-  height: inherit;
+.header {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
+  padding: 10px 30px;
+  background: #23242b;
+  color: #fff;
 }
-.inner .details {
-  background-color: transparent;
-  border: 2px solid rgba(164, 164, 164, 0.5);
-  border-radius: 10px;
-  backdrop-filter: blur(15px);
-  width: 65%;
-  padding: 15px;
+.u-name {
+  font-size: 20px;
+  padding-left: 17px;
 }
-.inner .details p {
-  text-align: justify;
-  color: rgb(231, 231, 231);
+
+.header i {
+  font-size: 22px;
+  cursor: pointer;
 }
-.inner .details h2 {
-  color: rgb(247, 247, 247);
+.header i:hover {
+  color: #127b8e;
 }
-.first-section {
-  margin: 20px 10px;
-  text-align: center;
-}
-.img-1 {
-  height: 100%;
-}
-.first-desc {
-  display: flex;
-  flex-direction: column;
-  text-align: justify;
-  margin-top: 30px;
-}
+
