@@ -1,6 +1,6 @@
 <?php
 require __DIR__."/inc/all.inc.php";
+
+render("index");
 ?>
 
- <?php
-require __DIR__."/pages/footer.php";
