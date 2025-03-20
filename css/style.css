@@ -4,6 +4,7 @@
   box-sizing: border-box;
   font-family: Poppins;
 }
+/***** Header *****/
 .header {
   display: flex;
   justify-content: space-between;
@@ -16,7 +17,9 @@
   font-size: 20px;
   padding-left: 17px;
 }
-
+.u-name span{
+  color: #127b8e;
+}
 .header i {
   font-size: 22px;
   cursor: pointer;
@@ -24,4 +27,25 @@
 .header i:hover {
   color: #127b8e;
 }
-
+/***** Body *****/
+.user-p{
+  text-align: center;
+  padding-left: 10px;
+  padding-top: 25px;
+}
+.user-p img{
+  width: 100px;
+  border-radius: 50%;
+}
+.user-p h4{
+  color: #ccc;
+  padding: 5px 0;
+}
+.side-bar{
+  width: 250px;
+  height: 100vh;
+  background: #262931;
+}
+.body{
+  display: flex;
+}
