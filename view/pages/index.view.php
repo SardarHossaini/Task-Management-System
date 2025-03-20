@@ -1,0 +1,60 @@
+<!-- MARK: Header -->
+<header class="header">
+  <h2 class="u-name">
+    SID<span>BAR</span>
+    <label for="checkbox" id="menubtn">
+      <i id="navbtn" class="fa fa-bars" aria-hidden="true"></i>
+    </label>
+  </h2>
+  <i class="fa fa-bell" aria-hidden="true"></i>
+</header>
+<!-- MARK: Body -->
+<input type="checkbox" id="checkbox" />
+<div class="body">
+  <!-- Side-Bar -->
+  <nav class="side-bar">
+    <div class="user-p">
+      <img src="images/sardar.jpg" alt="" />
+      <h4>Sardar</h4>
+    </div>
+    
+    <!-- Employee Navigation Bar -->
+    <ul>
+      <li>
+        <a href="#">
+          <i class="fa fa-tachometer" aria-hidden="true"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <i class="fa fa-tasks" aria-hidden="true"></i>
+          <span>My Task</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <i class="fa fa-bell" aria-hidden="true"></i>
+          <span>Notification</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <i class="fa fa-user" aria-hidden="true"></i>
+          <span>Profile</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <i class="fa fa-power-off" aria-hidden="true"></i>
+          <span>Logout</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <!-- Section 1 -->
+  <section class="section-1">
+    <h1>Wellcome</h1>
+    <p>#CodeWithSardar</p>
+  </section>
+</div>

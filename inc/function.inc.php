@@ -3,3 +3,12 @@
 function e($value){
   return htmlspecialchars($value);
 }
+
+
+function render($view){
+  ob_start();
+  require __DIR__."/../pages/".$view."view.php";
+  $content=ob_get_clean();
+
+  require __DIR__."/../view/layouts/main.view.php";
+}
