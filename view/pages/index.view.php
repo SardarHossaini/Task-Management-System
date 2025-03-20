@@ -17,40 +17,75 @@
       <img src="images/sardar.jpg" alt="" />
       <h4>Sardar</h4>
     </div>
-    
+    <?php if($user=="employee"): ?>
     <!-- Employee Navigation Bar -->
-    <ul>
-      <li>
-        <a href="#">
-          <i class="fa fa-tachometer" aria-hidden="true"></i>
-          <span>Dashboard</span>
-        </a>
-      </li>
-      <li>
-        <a href="#">
-          <i class="fa fa-tasks" aria-hidden="true"></i>
-          <span>My Task</span>
-        </a>
-      </li>
-      <li>
-        <a href="#">
-          <i class="fa fa-bell" aria-hidden="true"></i>
-          <span>Notification</span>
-        </a>
-      </li>
-      <li>
-        <a href="#">
-          <i class="fa fa-user" aria-hidden="true"></i>
-          <span>Profile</span>
-        </a>
-      </li>
-      <li>
-        <a href="#">
-          <i class="fa fa-power-off" aria-hidden="true"></i>
-          <span>Logout</span>
-        </a>
-      </li>
-    </ul>
+      <ul>
+        <li>
+          <a href="#">
+            <i class="fa fa-tachometer" aria-hidden="true"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-tasks" aria-hidden="true"></i>
+            <span>My Task</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-bell" aria-hidden="true"></i>
+            <span>Notification</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-power-off" aria-hidden="true"></i>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    <?php else: ?>
+      <!-- Admin Navigation Bar -->
+      <ul>
+        <li>
+          <a href="#">
+            <i class="fa fa-tachometer" aria-hidden="true"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-tasks" aria-hidden="true"></i>
+            <span>My Task</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-bell" aria-hidden="true"></i>
+            <span>Notification</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>Profile</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fa fa-sign-out" aria-hidden="true"></i>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    <?php endif; ?>
   </nav>
   <!-- Section 1 -->
   <section class="section-1">

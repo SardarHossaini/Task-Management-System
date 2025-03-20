@@ -5,7 +5,8 @@ function e($value){
 }
 
 
-function render($view){
+function render($view,$params){
+  extract($params);
   ob_start();
   require __DIR__."/../view/pages/".$view.".view.php";
   $content=ob_get_clean();
