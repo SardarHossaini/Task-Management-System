@@ -1,7 +1,7 @@
 <!-- MARK: Header -->
 <header class="header">
   <h2 class="u-name">
-    SID<span>BAR</span>
+    TASK<span>PRO</span>
     <label for="checkbox" id="menubtn">
       <i id="navbtn" class="fa fa-bars" aria-hidden="true"></i>
     </label>
@@ -18,7 +18,7 @@
        <div class="user">
         <i class="fa fa-user"></i>
        </div>
-      <h4>@user</h4>
+      <h5>@<?= $username ?></h5>
     </div>
     <?php if($user=="employee"): ?>
     <!-- Employee Navigation Bar -->

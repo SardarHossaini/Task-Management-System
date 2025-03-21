@@ -1,4 +1,5 @@
 <?php
+session_start();
 require __DIR__."/../inc/all.inc.php";
 
 if(isset($_POST['username']) && isset($_POST['password']))
