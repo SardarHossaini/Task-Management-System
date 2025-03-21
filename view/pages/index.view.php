@@ -14,8 +14,11 @@
   <!-- Side-Bar -->
   <nav class="side-bar">
     <div class="user-p">
-      <img src="images/sardar.jpg" alt="" />
-      <h4>Sardar</h4>
+      <!-- <img src="images/sardar.jpg" alt="" /> -->
+       <div class="user">
+        <i class="fa fa-user"></i>
+       </div>
+      <h4>@user</h4>
     </div>
     <?php if($user=="employee"): ?>
     <!-- Employee Navigation Bar -->
