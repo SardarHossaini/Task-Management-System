@@ -48,9 +48,10 @@
 .user-p .user i {
   font-size: 56px;
 }
-.user-p h4 {
+.user-p h5 {
   color: #ccc;
   padding: 5px 0;
+  margin-top: 4px;
 }
 .side-bar {
   width: 260px;

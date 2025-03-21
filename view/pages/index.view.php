@@ -48,7 +48,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="logout.php">
             <i class="fa fa-sign-out" aria-hidden="true"></i>
             <span>Logout</span>
           </a>
@@ -88,7 +88,7 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="logout.php">
             <i class="fa fa-sign-out" aria-hidden="true"></i>
             <span>Logout</span>
           </a>
