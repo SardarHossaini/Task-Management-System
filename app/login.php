@@ -1,6 +1,6 @@
 <?php
 
-if(!empty($_POST['username']) && !empty($_POST['password']))
+if(isset($_POST['username']) && isset($_POST['password']))
 {
   function validate_input($data){
     $data= trim($data);
@@ -9,10 +9,21 @@ if(!empty($_POST['username']) && !empty($_POST['password']))
     return $data;
   }
   $username=validate_input($_POST['username']);
-  var_dump($_POST);
+  $password=validate_input($_POST['password']);
+
+  if(empty($username)){
+    $em="user name is required";
+    header("Location: ../login.php?error=$em");
+    exit();
+  }else if(empty($password)){
+    $em="password is required";
+    header("Location: ../login.php?error=$em");
+    exit();
+  }
+
 
 }else{
-  $em="Please fill the blank";
+  $em="Unknown error occurred";
   header("Location: ../login.php?error=$em");
   exit();
 }

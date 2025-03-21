@@ -19,7 +19,7 @@
           <input type="password" name="password" id="password" />
           <label for="password">Password</label>
         </div>
-        <div class="role">
+        <!-- <div class="role">
           <div>
             <input type="radio" name="role" id="role" value="admin">
             <label for="role">Admin</label>
@@ -28,7 +28,7 @@
             <input type="radio" name="role" id="role" value="employee">
             <label for="role">Employee</label>
           </div>
-        </div>
+        </div> -->
         <button type="submit">Submit</button>
         <div class="register">
           <p>Don't have an account? <a href="../../register.php">Register</a></p>
