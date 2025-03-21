@@ -1,6 +1,6 @@
 <?php
 require __DIR__."/inc/all.inc.php";
 $rouls=[
-  'user'=>"admin"
+  'title'=>"login"
 ];
-render("login");
+render("login",$rouls);
