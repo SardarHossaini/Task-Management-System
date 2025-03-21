@@ -4,9 +4,9 @@
       <form action="">
         <h2>Login</h2>
         <div class="inputbox">
-          <i class="fas fa-envelope"></i>
-          <input type="email" name="email" id="email" />
-          <label for="email">Email</label>
+          <i class="fas fa-user"></i>
+          <input type="text" name="username" id="username" />
+          <label for="username">User Name</label>
         </div>
         <div class="inputbox">
           <i class="fas fa-lock"></i>
