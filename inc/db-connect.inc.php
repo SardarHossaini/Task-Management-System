@@ -1,7 +1,7 @@
 <?php
 
 try{
-  $pdo=new PDO("mysql:host=localhost;dbname=TMS",'root','',[
+  $pdo=new PDO("mysql:host=localhost;dbname=tms",'root','',[
     PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION
   ]);
 }catch(PDOException $e){
