@@ -1,8 +1,9 @@
 <section>
-  <div class="form-box">
+  <div class="back">
+    <div class="form-box">
     <div class="form-value">
       <form action="">
-        <h2>Login</h2>
+        <h2 class="loginTitle">Login</h2>
         <div class="inputbox">
           <i class="fas fa-user"></i>
           <input type="text" name="username" id="username" />
@@ -20,11 +21,12 @@
           >
           <a href="">Forget Password</a>
         </div>
-        <button type="submit">Log in</button>
+        <button type="submit">Submit</button>
         <div class="register">
           <p>Don't have an account? <a href="signin.html">Register</a></p>
         </div>
       </form>
     </div>
+  </div>
   </div>
 </section>
