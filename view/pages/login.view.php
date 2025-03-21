@@ -14,13 +14,16 @@
           <input type="password" name="password" id="password" />
           <label for="password">Password</label>
         </div>
-        <!-- <div class="forget">
-          <label for=""
-            ><input type="checkbox" name="remember" id="remember" />Remember
-            Me</label
-          >
-          <a href="">Forget Password</a>
-        </div> -->
+        <div class="forget">
+          <div>
+            <input type="radio" name="role" id="role" value="admin">
+            <label for="role">Admin</label>
+          </div>
+          <div>
+            <input type="radio" name="role" id="role" value="employee">
+            <label for="role">Employee</label>
+          </div>
+        </div>
         <button type="submit">Submit</button>
         <div class="register">
           <p>Don't have an account? <a href="../../register.php">Register</a></p>

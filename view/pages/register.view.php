@@ -3,7 +3,7 @@
     <div class="form-box" style="height: 500px !important">
     <div class="form-value">
       <form action="">
-        <h2>Signin</h2>
+        <h2 class="loginTitle">Signin</h2>
         <div class="inputbox">
           <i class="fas fa-user"></i>
           <input type="email" name="email" id="email" />
