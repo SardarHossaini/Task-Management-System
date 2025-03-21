@@ -3,7 +3,12 @@
     <div class="form-box">
     <div class="form-value">
       <form action="app/login.php" method="POST">
-        <h2 class="loginTitle">Login</h2>
+        <div><h2 class="loginTitle">Login</h2></div>
+        <?php if(isset($_GET['error'])): ?>
+          <div class="alert alert-danger" id="alert" role="alert">
+            <?= e($_GET['error']); ?>
+          </div>
+        <?php endif; ?>
         <div class="inputbox">
           <i class="fas fa-user"></i>
           <input type="text" name="username" id="username" />
@@ -14,7 +19,7 @@
           <input type="password" name="password" id="password" />
           <label for="password">Password</label>
         </div>
-        <div class="forget">
+        <div class="role">
           <div>
             <input type="radio" name="role" id="role" value="admin">
             <label for="role">Admin</label>

@@ -148,6 +148,7 @@ section {
   text-align: center;
   color: #127b8e;
   font-weight: bold;
+  margin: 10px 0;
 }
 .inputbox {
   position: relative;
@@ -186,20 +187,15 @@ input:valid ~ label {
   font-size: 1.2rem;
   top: 20px;
 }
-.forget {
+.role {
   margin: -15px 0 15px;
   font-size: 0.9rem;
   color: #fff;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
 }
-.forget label input {
+.role input {
   margin-right: 3px;
-}
-.forget a {
-  margin-left: 3px;
-  color: #127b8e !important;
-  text-decoration: none;
 }
 .forget a:hover {
   text-decoration: underline;
@@ -229,4 +225,7 @@ button {
 }
 .register p a:hover {
   text-decoration: underline;
+}
+#alert{
+  padding: 10px !important;
 }
