@@ -72,13 +72,16 @@
 .side-bar ul li {
   padding: 15px 0px;
   padding-left: 1.3rem;
-  transition: 500ms background;
+  transition: 200ms background;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.side-bar ul li:hover {
-  background: #127b8e;
+.side-bar ul li a:hover {
+  color: #127b8e;
+}
+.side-bar ul li .active {
+  color: #127b8e;
 }
 .side-bar ul li a {
   text-decoration: none;

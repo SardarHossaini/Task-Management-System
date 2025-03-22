@@ -3,6 +3,7 @@ session_start();
 if(isset($_SESSION['role']) && isset($_SESSION['id'])){
   require __DIR__."/inc/all.inc.php";
   $rouls=[
+    'active'=>'index',
     'user'=>$_SESSION['role'],
     "username"=>$_SESSION['username']
   ];

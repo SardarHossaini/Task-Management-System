@@ -58,13 +58,13 @@
       <!-- Admin Navigation Bar -->
       <ul>
         <li>
-          <a href="../index.php" class="">
+          <a href="../index.php" class=<?= $active=='index' ? 'active' : "" ?> >
             <i class="fa fa-tachometer" aria-hidden="true"></i>
             <span>Dashboard</span>
           </a>
         </li>
         <li>
-          <a href="./../users.php">
+          <a href="./../users.php" class=<?= $active=='user' ? 'active' : "" ?>>
             <i class="fa fa-users" aria-hidden="true"></i>
             <span>Manage Users</span>
           </a>
