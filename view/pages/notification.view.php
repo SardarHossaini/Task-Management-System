@@ -7,6 +7,8 @@ $navContant=ob_get_clean();
   <?= $navContant ?>
   <!-- Section 1 -->
   <section class="section-1">
-    <h1>Notification</h1>
+    <div class="back2">
+      <h4>Notifications</h4>
+    </div>
   </section>
 </div>
