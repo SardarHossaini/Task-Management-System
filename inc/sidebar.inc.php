@@ -82,7 +82,7 @@
           </a>
         </li>
         <li>
-          <a href="notification.php">
+          <a href="./../notification.php"  class=<?= $active=='notification' ? 'active' : "" ?>>
             <i class="fa fa-bell" aria-hidden="true"></i>
             <span>Notification</span>
           </a>
