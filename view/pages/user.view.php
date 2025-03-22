@@ -46,8 +46,14 @@ foreach($results as $result){
         <?php endforeach; ?>
       </tbody>
     </table>
+    <?php if(isset($_REQUEST['message'])): ?>
+      <div class="alert alert-success" id="alert" role="alert">
+        <?= $_GET['message']; ?>
+      </div>
+  <?php endif; ?>
     <?php endif; ?>
   </div>
   </div>
+  
 </section>
 </div>

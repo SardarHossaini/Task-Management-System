@@ -1,0 +1,29 @@
+<?php
+ob_start();
+require __DIR__."/../../inc/sidebar.inc.php";
+$navContant=ob_get_clean();
+?>
+
+  <?= $navContant ?>
+  <!-- Section 1 -->
+  <section class="section-1">
+    <div class="back2">
+      <div class="row d-flex justify-content-center">
+      <div class="col-sm-12 col-md-6">
+      <h3>Add New User:</h3>
+        <form action="../../Model/add-user.model.php" method="post">
+          
+            <label for="full-name">Full Name</label>
+            <input type="text" name="full_name" class="form-control mb-3">
+            <label for="user-name">User Name</label>
+            <input type="text" name="username" class="form-control mb-3">
+            <label for="passwrod">Password</label>
+            <input type="password" name="password" class="form-control mb-3">
+            <button type="submit" class="btn btn-success">Add</button>
+          
+        </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
