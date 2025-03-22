@@ -1,12 +1,11 @@
 <?php
 require __DIR__."/../../inc/db-connect.inc.php";
+require __DIR__."/../../Model/user.model.php";
 ob_start();
 require __DIR__."/../../inc/sidebar.inc.php";
 $navContant=ob_get_clean();
 
-$stsm=$pdo->prepare("SELECT * FROM `users`");
-$stsm->execute();
-$results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+$results=get_all_users($pdo);
 
 foreach($results as $result){
 }
@@ -18,10 +17,11 @@ foreach($results as $result){
   <div class="back2">
     <div class="container" id="manageUser">
     <div class="titleUserManage">
-      <h4>Manage Users</h4>
+      <h3>Manage Users</h3>
       <a href="./../../add-user.php" title="add" class="btn btn-success"><i class="fa fa-user-plus"></i></a>
     </div>
-    <table class="table">
+    <?php if($result != 0): ?>
+      <table class="table">
       <thead>
         <tr>
           <th scope="col">#</th>
@@ -32,20 +32,21 @@ foreach($results as $result){
         </tr>
       </thead>
       <tbody>
-        <?php foreach($results as $result): ?>
+        <?php $i=0; foreach($results as $result): ?>
           <tr>
-            <td scope="row"><?= $result['id'] ?></td>
+            <td scope="row"><?= ++$i ?></td>
             <td><?= $result['full_name'] ?></td>
             <td><?= $result['username'] ?></td>
             <td><?= $result['role'] ?></td>
             <td>
-              <a href="user-edit.php" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
-              <a href="user-delete.php" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>
+              <a href="edit-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
+              <a href="delete-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>
             </td>
           </tr>
         <?php endforeach; ?>
       </tbody>
     </table>
+    <?php endif; ?>
   </div>
   </div>
 </section>

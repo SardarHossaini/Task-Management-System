@@ -64,7 +64,7 @@
           </a>
         </li>
         <li>
-          <a href="./../users.php" class=<?= $active=='user' ? 'active' : "" ?>>
+          <a href="./../users.php" title="Mange Users" class=<?= $active=='user' ? 'active' : "" ?>>
             <i class="fa fa-users" aria-hidden="true"></i>
             <span>Manage Users</span>
           </a>

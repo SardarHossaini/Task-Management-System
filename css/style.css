@@ -114,6 +114,17 @@
 #checkbox:checked ~ .body .side-bar a span {
   display: none;
 }
+@media (max-width: 922px) {
+  .body .side-bar {
+    width: 60px;
+  }
+  .body .side-bar .user-p {
+    visibility: hidden;
+  }
+  .body .side-bar a span {
+    display: none;
+  }
+}
 
 /* Login page */
 section {
@@ -235,8 +246,8 @@ button {
   display: flex;
   justify-content: space-between;
 }
-.titleUserManage h4 {
-  margin-bottom: 10px;
+.titleUserManage h3 {
+  margin-bottom: 10px
 }
 .back2 {
   width: 100%;
@@ -247,6 +258,7 @@ button {
 }
 #manageUser table {
   color: white;
+  margin-top: 20px;
 }
 #manageUser table tr td a {
   padding: 6px 10px !important;
