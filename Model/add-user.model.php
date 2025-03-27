@@ -28,4 +28,16 @@ if(!empty($full_name) && !empty($username) && !empty($password)){
   $stsm->execute();
   $em="user added successfully";
   header("Location:../users.php?message=$em");
+}elseif(empty($full_name)){
+  $em="full-name is required";
+  header("Location: ../add-user.php?error=$em");
+  exit();
+}elseif(empty($username)){
+  $em="user-name is required";
+  header("Location: ../add-user.php?error=$em");
+  exit();
+}else{
+  $em="password is required";
+  header("Location: ../add-user.php?error=$em");
+  exit();
 }
