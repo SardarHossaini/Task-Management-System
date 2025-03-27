@@ -11,6 +11,12 @@ $navContant=ob_get_clean();
       <div class="row d-flex justify-content-center">
       <div class="col-sm-12 col-md-6">
       <h3>Add New User:</h3>
+      <?php if(isset($_REQUEST['error'])): ?>
+        <div class="alert alert-danger alert-dismissible mt-2">
+          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          <strong>Warning!</strong> <?= e($_GET['error']); ?>
+        </div>
+      <?php endif; ?>
         <form action="../../Model/add-user.model.php" method="post">
           
             <label for="full-name">Full Name</label>

@@ -18,8 +18,14 @@ foreach($results as $result){
     <div class="container" id="manageUser">
     <div class="titleUserManage">
       <h3>Manage Users</h3>
-      <a href="./../../add-user.php" title="add" class="btn btn-success"><i class="fa fa-user-plus"></i></a>
+      <a href="./../../add-user.php" title="add" class="btn btn-success mt-1">Add</i></a>
     </div>
+    <?php if(isset($_REQUEST['message'])): ?>
+      <div class="alert alert-success alert-dismissible mt-2">
+          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          <strong>Success!</strong> <?= e($_GET['message']); ?>
+      </div>
+    <?php endif; ?>
     <?php if($result != 0): ?>
       <table class="table">
       <thead>
@@ -46,11 +52,6 @@ foreach($results as $result){
         <?php endforeach; ?>
       </tbody>
     </table>
-    <?php if(isset($_REQUEST['message'])): ?>
-      <div class="alert alert-success" id="alert" role="alert">
-        <?= $_GET['message']; ?>
-      </div>
-  <?php endif; ?>
     <?php endif; ?>
   </div>
   </div>

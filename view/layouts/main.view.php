@@ -24,7 +24,7 @@
     />
 
     <!-- Bootstrap.bundle.min.js offline -->
-    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="../../bootstrap/js/bootstrap.bundle.min.js"></script>
 
     <!-- Bootstrap.bundle.min.js online -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
