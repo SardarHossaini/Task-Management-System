@@ -19,13 +19,22 @@ $navContant=ob_get_clean();
       <?php endif; ?>
         <form action="../../Model/add-user.model.php" method="post">
           
-            <label for="full-name">Full Name</label>
-            <input type="text" name="full_name" class="form-control mb-3">
-            <label for="user-name">User Name</label>
-            <input type="text" name="username" class="form-control mb-3">
-            <label for="passwrod">Password</label>
-            <input type="password" name="password" class="form-control mb-3">
-            <button type="submit" class="btn btn-success">Add</button>
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" name="full_name" class="form-control mb-3">
+            </div>
+            <div class="form-group">
+              <label for="user-name">User Name</label>
+              <input type="text" name="username" class="form-control mb-3">
+            </div>
+            <div class="form-group">
+              <label for="passwrod">Password</label>
+              <input type="password" name="password" class="form-control mb-3">
+            </div>
+            <div class="actions">
+              <input type="submit" value="Add" class="btn btn-success">
+              <a href="./../../users.php" class="btn btn-outline-success">Cancel</a>
+            </div>
           
         </form>
         </div>
