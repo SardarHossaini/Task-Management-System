@@ -35,13 +35,6 @@ if(isset($_POST['username']) && isset($_POST['password']))
       $passwordDB=$user['password'];
       $role=$user['role'];
       $id=$user['id'];
-      var_dump($username);
-      var_dump($usernameDB);
-      if($username === $usernameDB){
-        echo "yes";
-      }else{
-        echo "NO";
-      }
 
       if($username === $usernameDB){
         if(password_verify($password, $passwordDB)){
