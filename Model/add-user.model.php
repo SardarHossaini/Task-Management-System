@@ -3,7 +3,7 @@ require __DIR__."/../inc/db-connect.inc.php";
 $full_name=$_POST['full_name'];
 $username=$_POST['username'];
 $password=$_POST['password'];
-
+$password=password_hash($password,PASSWORD_DEFAULT);
 
 
 if(!empty($full_name) && !empty($username) && !empty($password)){

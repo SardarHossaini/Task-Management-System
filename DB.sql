@@ -7,3 +7,6 @@ CREATE TABLE users(
   role ENUM('admin','employee') NOT NULL DEFAULT 'employee',
   create_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+
+
