@@ -5,6 +5,7 @@ if(isset($_SESSION['role']) && isset($_SESSION['id'])){
   $rouls=[
     'title'=>"Notification",
     'active'=>'notification',
+    'style'=>'style',
     'user'=>$_SESSION['role'],
     "username"=>$_SESSION['username']
   ];

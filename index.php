@@ -5,6 +5,7 @@ if(isset($_SESSION['role']) && isset($_SESSION['id'])){
   $rouls=[
     'active'=>'index',
     'user'=>$_SESSION['role'],
+    'style'=>'style',
     "username"=>$_SESSION['username']
   ];
   render("index",$rouls);
