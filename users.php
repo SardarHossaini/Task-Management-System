@@ -14,5 +14,4 @@ if(isset($_SESSION['role']) && isset($_SESSION['id'])){
   $em="First Login";
   header("Location: ../login.php?error=$em");
   exit();
-
 }
