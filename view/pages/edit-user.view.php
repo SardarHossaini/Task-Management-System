@@ -1,0 +1,49 @@
+<?php
+ob_start();
+require __DIR__."/../../inc/sidebar.inc.php";
+$navContant=ob_get_clean();
+require __DIR__."/../../Model/user.model.php";
+
+$id=(int) ($_GET['id']);
+
+$user=get_user_into($id)[0];
+?>
+
+  <?= $navContant ?>
+  <!-- Section 1 -->
+  <section class="section-1">
+    <div class="back2">
+      <div class="row d-flex justify-content-center">
+      <div class="col-sm-12 col-md-6">
+      <h3>Edit User:</h3>
+      <?php if(isset($_REQUEST['error'])): ?>
+        <div class="alert alert-danger alert-dismissible mt-2">
+          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          <strong>Warning!</strong> <?= e($_GET['error']); ?>
+        </div>
+      <?php endif; ?>
+        <form action="../../Model/edit-user.model.php?<?= http_build_query(['id'=>$id]) ?>" method="post">
+          
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" name="full_name" class="form-control mb-3" value="<?= $user['full_name'] ?>">
+            </div>
+            <div class="form-group">
+              <label for="user-name">User Name</label>
+              <input type="text" name="username" class="form-control mb-3" value="<?= $user['username'] ?>">
+            </div>
+            <div class="form-group">
+              <label for="passwrod">New Password</label>
+              <input type="password" name="password" class="form-control mb-3">
+            </div>
+            <div class="actions">
+              <input type="submit" value="Add" class="btn add-btn">
+              <a href="./../../users.php" class="btn cancel-btn">Cancel</a>
+            </div>
+          
+        </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

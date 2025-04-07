@@ -18,7 +18,7 @@ foreach($results as $result){
     <div class="container" id="manageUser">
     <div class="titleUserManage">
       <h3>Manage Users</h3>
-      <a href="./../../add-user.php" title="add" class="btn btn-success mt-1">Add</i></a>
+      <a href="./../../add-user.php" title="add" class="btn add-btn mt-1">Add</i></a>
     </div>
     <?php if(isset($_REQUEST['message'])): ?>
       <div class="alert alert-success alert-dismissible mt-2">

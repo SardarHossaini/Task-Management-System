@@ -10,3 +10,11 @@ function get_all_users($pdo){
   }
   return $results;
 }
+function get_user_into($id){
+  global $pdo;
+  $stsm=$pdo->prepare("SELECT * FROM `users` WHERE `id`=:id");
+  $stsm->bindValue(':id',$id);
+  $stsm->execute();
+  $result=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  return $result;
+}

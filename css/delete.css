@@ -15,21 +15,3 @@
   display: flex;
   justify-content: space-between;
 }
-.submit-btn {
-  background-color: #127b8e;
-  color: white;
-}
-.submit-btn:hover {
-  background-color: #116270 !important;
-
-}
-.cancel-btn{
-  border: 1px solid #127b8e;
-  margin-left: 10px;
-  color: #127b8e;
-}
-.cancel-btn:hover {
-  border: 2px solid #127b8e;
-  color: #127b8e;
-
-}

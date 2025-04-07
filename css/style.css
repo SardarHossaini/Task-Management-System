@@ -241,7 +241,23 @@ button {
   font-weight: 600;
   color: white;
 }
-.register {
+.add-btn {
+  background-color: #127b8e;
+  color: white;
+}
+.add-btn:hover {
+  background-color: #0d6c7c !important;
+}
+.cancel-btn {
+  border: 1px solid #127b8e;
+  margin-left: 10px;
+  color: #127b8e;
+}
+.cancel-btn:hover {
+  color: white;
+  background-color: #127b8e;
+}
+.cancel-btn .register {
   font-size: 0.9rem;
   color: #fff;
   text-align: center;

@@ -15,7 +15,7 @@ $result=$stsm->fetch(PDO::FETCH_ASSOC);
   <p>Are you sure?</p>
   <p>to delete <?php echo $result['full_name'] ?></p>
   <div class="actionbtn">
-    <a href="./../../Model/deleteuser.app.php?<?= http_build_query(['id'=>$result['id']]) ?>" class="btn submit-btn">Sure</a>
+    <a href="./../../Model/deleteuser.app.php?<?= http_build_query(['id'=>$result['id']]) ?>" class="btn add-btn">Sure</a>
   <a href="/users.php" class="btn cancel-btn">Cancel</a>
   </div>
   </div>

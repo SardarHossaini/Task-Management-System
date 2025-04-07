@@ -32,8 +32,8 @@ $navContant=ob_get_clean();
               <input type="password" name="password" class="form-control mb-3">
             </div>
             <div class="actions">
-              <input type="submit" value="Add" class="btn btn-success">
-              <a href="./../../users.php" class="btn btn-outline-success">Cancel</a>
+              <input type="submit" value="Add" class="btn add-btn">
+              <a href="./../../users.php" class="btn cancel-btn">Cancel</a>
             </div>
           
         </form>
