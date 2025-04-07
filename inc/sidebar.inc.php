@@ -70,7 +70,7 @@
           </a>
         </li>
         <li>
-          <a href="create_task.php">
+          <a href="create-task.php" class=<?= $active=='task' ? 'active' : "" ?>>
             <i class="fa fa-plus" aria-hidden="true"></i>
             <span>Create Task</span>
           </a>

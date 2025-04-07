@@ -3,7 +3,7 @@ session_start();
 if(isset($_SESSION['role']) && isset($_SESSION['id'])){
   require __DIR__."/inc/all.inc.php";
   $rouls=[
-    'title'=>"Manage Users",
+    'title'=>"add-user",
     'style'=>'style',
     'active'=>'user',
     'user'=>$_SESSION['role'],
