@@ -18,7 +18,7 @@
        <div class="user">
         <i class="fa fa-user"></i>
        </div>
-      <h5>@<?= $username ?></h5>
+      <h5><?= $username ?></h5>
     </div>
     <?php if($user=="employee"): ?>
     <!-- Employee Navigation Bar -->

@@ -32,6 +32,8 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <?php echo $content; ?>
+    <div class="back3">
+      <?php echo $content; ?>
+    </div>
   </body>
 </html>

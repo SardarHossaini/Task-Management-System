@@ -5,6 +5,17 @@
   font-family: Poppins;
 }
 /***** Header *****/
+body {
+  background: url("../images/4.jpg") repeat;
+  background-position: center;
+  background-size: cover;
+}
+.back3 {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.216);
+  color: white !important;
+}
 .header {
   display: flex;
   justify-content: space-between;
@@ -43,10 +54,12 @@
   width: 90px;
   height: 90px;
   border-radius: 50%;
-  background-color: rgb(237, 237, 237);
+  background-color: rgb(173, 173, 173);
+  overflow: hidden;
 }
 .user-p .user i {
-  font-size: 56px;
+  font-size: 74px;
+  margin-top: 20px;
 }
 .user-p h5 {
   color: #ccc;
@@ -127,13 +140,13 @@
 }
 
 /* Login page */
-section {
+/* section {
   min-height: 100vh;
   width: 100%;
   background: url("../images/4.jpg") no-repeat;
   background-position: center;
   background-size: cover;
-}
+} */
 .back {
   width: 100%;
   height: 100vh;
@@ -141,6 +154,9 @@ section {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+.back2 {
+  padding: 20px;
 }
 .form-box {
   position: relative;
@@ -249,13 +265,7 @@ button {
 .titleUserManage h3 {
   margin-bottom: 10px;
 }
-.back2 {
-  width: 100%;
-  height: 100vh;
-  background-color: rgba(0, 0, 0, 0.216);
-  color: white !important;
-  padding: 30px;
-}
+
 #manageUser table {
   color: white;
   margin-top: 20px;
