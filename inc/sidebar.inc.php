@@ -76,7 +76,7 @@
           </a>
         </li>
         <li>
-          <a href="tasks.php">
+          <a href="all-tasks.php" class=<?= $active=='tasks' ? 'active' : "" ?>>
             <i class="fa fa-tasks" aria-hidden="true"></i>
             <span>All Tasks</span>
           </a>

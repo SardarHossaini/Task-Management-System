@@ -15,6 +15,17 @@ function get_user_into($id){
   $stsm=$pdo->prepare("SELECT * FROM `users` WHERE `id`=:id");
   $stsm->bindValue(':id',$id);
   $stsm->execute();
-  $result=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  $result=$stsm->fetch();
   return $result;
+}
+
+function get_all_tasks($pdo){
+  $stsm=$pdo->prepare("SELECT * FROM `tasks`");
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  }else{
+    $results=0;
+  }
+  return $results;
 }
