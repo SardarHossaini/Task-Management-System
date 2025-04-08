@@ -6,16 +6,17 @@ $navContant=ob_get_clean();
 require __DIR__."/../../inc/db-connect.inc.php";
 require __DIR__."/../../Model/user.model.php";
 
-$all_users=get_all_users($pdo)==0 ? 0 : count(get_all_users($pdo));
-$due_today_tasks= get_all_tasks_due_today($pdo)==0 ? 0: count(get_all_tasks_due_today($pdo));
-$overdue_tasks=get_all_tasks_overdue($pdo)==0 ? 0 : count(get_all_tasks_overdue($pdo));
-$no_deadline_tasks=get_all_tasks_no_deadline($pdo) == 0 ? 0 : count(get_all_tasks_no_deadline($pdo));
-$all_tasks= get_all_tasks($pdo) == 0 ? 0 : count(get_all_tasks($pdo));
+if($_SESSION['role']=="admin"){
+  $all_users=get_all_users($pdo)==0 ? 0 : count(get_all_users($pdo));
+  $due_today_tasks= get_all_tasks_due_today($pdo)==0 ? 0: count(get_all_tasks_due_today($pdo));
+  $overdue_tasks=get_all_tasks_overdue($pdo)==0 ? 0 : count(get_all_tasks_overdue($pdo));
+  $no_deadline_tasks=get_all_tasks_no_deadline($pdo) == 0 ? 0 : count(get_all_tasks_no_deadline($pdo));
+  $all_tasks= get_all_tasks($pdo) == 0 ? 0 : count(get_all_tasks($pdo));
 
-$pending=get_tasks_status('pending')['count'];
-$inProgress=get_tasks_status('in-progress')['count'];
-$completed=get_tasks_status('completed')['count'];
-
+  $pending=get_tasks_status('pending')['count'];
+  $inProgress=get_tasks_status('in-progress')['count'];
+  $completed=get_tasks_status('completed')['count'];
+}
 ?>
 
   <?= $navContant ?>
