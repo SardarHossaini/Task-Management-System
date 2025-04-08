@@ -30,9 +30,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
     <!-- Custome Style -->
     <link rel="stylesheet" href="css/<?= $style ?>.css" />
-    <?php if(!empty($style2)): ?>
-      <link rel="stylesheet" href="css/<?= $style2 ?>.css">
-    <?php endif; ?>
   </head>
   <body>
     <div class="back3">

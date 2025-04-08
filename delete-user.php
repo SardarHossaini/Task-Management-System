@@ -5,7 +5,6 @@ if(isset($_SESSION['role']) && isset($_SESSION['id']) && $_SESSION['role']=="adm
   $rouls=[
     'title'=>"delete-user",
     'style'=>'style',
-    'style2'=>'delete',
     'active'=>'user',
     'user'=>$_SESSION['role'],
     "username"=>$_SESSION['username']

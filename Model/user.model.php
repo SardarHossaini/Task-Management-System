@@ -87,3 +87,16 @@ function get_all_tasks_by_Id($id){
   }
   return $results;
 }
+
+function get_tasks_status($status){
+  global $pdo;
+  $stsm=$pdo->prepare("SELECT COUNT(*) AS 'count' FROM `tasks` WHERE `status`=:status");
+  $stsm->bindValue(':status',$status);
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $result=$stsm->fetch();
+  }else{
+    $result=0;
+  }
+  return $result;
+}
