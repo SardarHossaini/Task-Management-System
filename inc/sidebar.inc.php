@@ -36,15 +36,15 @@
           </a>
         </li>
         <li>
-          <a href="#">
-            <i class="fa fa-bell" aria-hidden="true"></i>
-            <span>Notification</span>
+          <a href="profile.php" class=<?= $active=='profile' ? 'active' : "" ?>>
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>Profile</span>
           </a>
         </li>
         <li>
-          <a href="#">
-            <i class="fa fa-user" aria-hidden="true"></i>
-            <span>Profile</span>
+          <a href="notification.php" class=<?= $active=='notification' ? 'active' : "" ?>>
+            <i class="fa fa-bell" aria-hidden="true"></i>
+            <span>Notification</span>
           </a>
         </li>
         <li>
