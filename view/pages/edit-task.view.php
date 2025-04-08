@@ -51,7 +51,7 @@ $task=get_task($id);
               </select>
             </div>
             <div class="actions">
-              <input type="submit" value="Add" class="btn add-btn">
+              <input type="submit" value="update" class="btn add-btn">
             </div>
           
         </form>

@@ -7,7 +7,7 @@ require __DIR__."/../../Model/user.model.php";
 $id=(int) ($_GET['id']);
 
 $user=get_user_into($id);
-var_dump($user);
+// var_dump($user);
 ?>
 
   <?= $navContant ?>
@@ -38,7 +38,7 @@ var_dump($user);
               <input type="password" name="password" class="form-control mb-3">
             </div>
             <div class="actions">
-              <input type="submit" value="Add" class="btn add-btn">
+              <input type="submit" value="update" class="btn add-btn">
               <a href="./../../users.php" class="btn cancel-btn">Cancel</a>
             </div>
           

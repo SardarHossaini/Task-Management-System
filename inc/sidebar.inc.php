@@ -30,7 +30,7 @@
           </a>
         </li>
         <li>
-          <a href="my-task.php" class=<?= $active=='my-tasks' ? 'active' : "" ?>>
+          <a href="my-tasks.php" class=<?= $active=='my-tasks' ? 'active' : "" ?>>
             <i class="fa fa-tasks" aria-hidden="true"></i>
             <span>My Task</span>
           </a>

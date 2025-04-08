@@ -42,8 +42,7 @@ $tasks=get_all_tasks_by_Id($_SESSION['id']);
             <td><?= $task['description'] ?></td>
             <td><?= $task['status'] ?></td>
             <td>
-              <a href="edit-task.php?<?= http_build_query(['id'=> $task['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
-              <a href="Model/delete-task.model.php?<?=http_build_query(['id'=> $task['id']]) ?>" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>
+              <a href="edit-task-employee.php?<?= http_build_query(['id'=> $task['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
             </td>
           </tr>
         <?php endforeach; ?>
