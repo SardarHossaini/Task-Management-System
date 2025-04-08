@@ -6,7 +6,8 @@ require __DIR__."/../../Model/user.model.php";
 
 $id=(int) ($_GET['id']);
 
-$user=get_user_into($id)[0];
+$user=get_user_into($id);
+var_dump($user);
 ?>
 
   <?= $navContant ?>
