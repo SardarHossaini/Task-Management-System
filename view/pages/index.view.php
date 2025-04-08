@@ -16,6 +16,14 @@ if($_SESSION['role']=="admin"){
   $pending=get_tasks_status('pending')['count'];
   $inProgress=get_tasks_status('in-progress')['count'];
   $completed=get_tasks_status('completed')['count'];
+}else{
+  $my_tasks=get_all_tasks_by_Id($_SESSION['id']) == 0 ? 0 : count(get_all_tasks_by_Id($_SESSION['id']));
+  $myPendingTasks=get_tasks_status_by_id("pending",$_SESSION['id'])['count'];
+  $myInProgressTasks=get_tasks_status_by_id("in-progress",$_SESSION['id'])['count'];
+  $myCompletedTasks=get_tasks_status_by_id("completed",$_SESSION['id'])['count'];
+  $myDueToday=get_my_tasks_due_today($_SESSION['id']);
+  $myOverdue=get_my_tasks_overdue($_SESSION['id']);
+  $myNoDeadline=get_my_tasks_no_deadline($_SESSION['id']);
 }
 ?>
 
@@ -23,18 +31,12 @@ if($_SESSION['role']=="admin"){
   <!-- Section 1 -->
   <section class="section-1">
     <div class="back2">
-      <?php if($_SESSION['role']=="admin"): ?>
-        <div class="dashboard row">
+      <div class="dashboard row">
+        <?php if($_SESSION['role']=="admin"): ?>
           <div class="dashboard-item col-6 col-md-4 col-lg-3">
             <div class="iner">
               <i class="fa fa-users"></i>
               <span><?= $all_users ?> Employee(s)</span>
-            </div>
-          </div>
-          <div class="dashboard-item col-6 col-md-4 col-lg-3">
-            <div class="iner">
-              <i class="fa fa-tasks"></i>
-              <span><?= $all_tasks ?> All Tasks</span>
             </div>
           </div>
           <div class="dashboard-item col-6 col-md-4 col-lg-3">
@@ -79,10 +81,57 @@ if($_SESSION['role']=="admin"){
               <span><?= $completed ?> Completed</span>
             </div>
           </div>
-        </div>
-      <?php else: ?>
-        <h3>Employee Dashborad</h3>
-      <?php endif; ?>
+        <?php else: ?>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-tasks"></i>
+              <span><?= $my_tasks ?> My Tasks</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-calendar-day"></i>
+              <span><?= $myDueToday ?> Due Today Tasks</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-window-close"></i>
+              <span><?= $myOverdue ?> Overdue Tasks</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-clock"></i>
+              <span><?= $myNoDeadline ?> No Deadline</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-bell"></i>
+              <span>5 Notifications</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-square"></i>
+              <span><?= $myPendingTasks ?> Pending</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-spinner"></i>
+              <span><?= $myInProgressTasks ?> In-Progress</span>
+            </div>
+          </div>
+          <div class="dashboard-item col-6 col-md-4 col-lg-3">
+            <div class="iner">
+              <i class="fa fa-square-check"></i>
+              <span><?= $myCompletedTasks ?> Completed</span>
+            </div>
+          </div>
+        <?php endif; ?>
+      </div>
     </div>
   </section>
 </div>
