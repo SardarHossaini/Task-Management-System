@@ -34,6 +34,7 @@ $tasks=get_all_tasks($pdo);
           <th scope="col">Description</th>
           <th scope="col">Assigned to</th>
           <th scope="col">status</th>
+          <th scope="col">Due Date</th>
           <th scope="col">action</th>
         </tr>
       </thead>
@@ -46,6 +47,7 @@ $tasks=get_all_tasks($pdo);
             <td><?= $task['description'] ?></td>
             <td><?= $user['full_name'] ?></td>
             <td><?= $task['status'] ?></td>
+            <td><?= $task['due_date'] ?></td>
             <td>
               <a href="edit-task.php?<?= http_build_query(['id'=> $task['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
               <a href="Model/delete-task.model.php?<?=http_build_query(['id'=> $task['id']]) ?>" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>

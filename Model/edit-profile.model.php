@@ -8,19 +8,19 @@ $confirm_password=$_POST['confirm-password'];
 
 if(empty($full_name)){
   $em="full-name is required";
-  header("Location: ../profile.php?error=$em");
+  header("Location: ../edit-profile.php?error=$em");
   exit();
 }elseif(empty($username)){
   $em="user-name is required";
-  header("Location: ../profile.php?error=$em");
+  header("Location: ../edit-profile.php?error=$em");
   exit();
 }elseif(empty($password)){
   $em="password is required";
-  header("Location: ../profile.php?error=$em");
+  header("Location: ../edit-profile.php?error=$em");
   exit();
 }elseif(empty($confirm_password)){
   $em="confimr password is required";
-  header("Location: ../profile.php?error=$em");
+  header("Location: ../edit-profile.php?error=$em");
   exit();
 }else{
   if($password==$confirm_password){
@@ -35,7 +35,7 @@ if(empty($full_name)){
     header("Location:../profile.php?message=$em");
   }else{
     $em="New password and confirm password do not match";
-    header("Location: ../profile.php?error=$em");
+    header("Location: ../edit-profile.php?error=$em");
     exit();
   }
 }

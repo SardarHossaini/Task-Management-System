@@ -31,6 +31,7 @@ $tasks=get_all_tasks_by_Id($_SESSION['id']);
           <th scope="col">title</th>
           <th scope="col">Description</th>
           <th scope="col">status</th>
+          <th scope="col">Due Date</th>
           <th scope="col">action</th>
         </tr>
       </thead>
@@ -41,6 +42,7 @@ $tasks=get_all_tasks_by_Id($_SESSION['id']);
             <td><?= $task['title'] ?></td>
             <td><?= $task['description'] ?></td>
             <td><?= $task['status'] ?></td>
+            <td><?= $task['due_date'] ?></td>
             <td>
               <a href="edit-task-employee.php?<?= http_build_query(['id'=> $task['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
             </td>

@@ -28,30 +28,30 @@ foreach($results as $result){
     <?php endif; ?>
     <?php if($result != 0): ?>
       <table class="table">
-      <thead>
-        <tr>
-          <th scope="col">#</th>
-          <th scope="col">Full Name</th>
-          <th scope="col">User Name</th>
-          <th scope="col">Role</th>
-          <th scope="col">Action</th>
-        </tr>
-      </thead>
-      <tbody>
-        <?php $i=0; foreach($results as $result): ?>
+        <thead>
           <tr>
-            <td scope="row"><?= ++$i ?></td>
-            <td><?= $result['full_name'] ?></td>
-            <td><?= $result['username'] ?></td>
-            <td><?= $result['role'] ?></td>
-            <td>
-              <a href="edit-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
-              <a href="delete-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>
-            </td>
+            <th scope="col">#</th>
+            <th scope="col">Full Name</th>
+            <th scope="col">User Name</th>
+            <th scope="col">Role</th>
+            <th scope="col">Action</th>
           </tr>
-        <?php endforeach; ?>
-      </tbody>
-    </table>
+        </thead>
+        <tbody>
+          <?php $i=0; foreach($results as $result): ?>
+            <tr>
+              <td scope="row"><?= ++$i ?></td>
+              <td><?= $result['full_name'] ?></td>
+              <td><?= $result['username'] ?></td>
+              <td><?= $result['role'] ?></td>
+              <td>
+                <a href="edit-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="edit" class="btn btn-primary"><i class="fa fa-edit"></i></a>
+                <a href="delete-user.php?<?php echo http_build_query(['id'=> $result['id']]) ?>" title="delete" class="btn btn-danger"><i class="fa fa-trash"></i></a>
+              </td>
+            </tr>
+          <?php endforeach; ?>
+        </tbody>
+      </table>
     <?php endif; ?>
   </div>
   </div>
