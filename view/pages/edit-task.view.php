@@ -39,16 +39,20 @@ $task=get_task($id);
             </div>
             <div class="form-group">
               <label for="description">Description</label>
-              <textarea name="description" id="description" rows="10" class="form-control mb-3" placeholder="description..."><?= $task['description'] ?></textarea>
+              <textarea name="description" id="description" rows="8" class="form-control mb-3" placeholder="description..."><?= $task['description'] ?></textarea>
             </div>
             <div class="form-group">
               <label for="assigned_to">Assigned to</label>
-              <select name="assigned_to" id="assigned_to" class="form-control mb-4" >
+              <select name="assigned_to" id="assigned_to" class="form-control mb-3" >
                 <option value="<?= $task['assigned_to'] ?>">assign to</option>
                 <?php foreach($users as $user): ?>
                   <option value="<?= $user['id'] ?>"><?= $user['full_name'] ?></option>
                 <?php endforeach; ?>
               </select>
+            </div>
+            <div class="form-group">
+              <label for="title">Due Date</label>
+              <input type="date" name="due_date" class="form-control mb-3" value="<?= $task['due_date'] ?>">
             </div>
             <div class="actions">
               <input type="submit" value="update" class="btn add-btn">
