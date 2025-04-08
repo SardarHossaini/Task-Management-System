@@ -11,6 +11,6 @@ if(!empty($id) && !empty($status)){
   $stsm->bindValue(':id',$id);
   $stsm->execute();
   
-  $em="task edited successfully";
+  $em="task updated successfully";
   header("Location: ../my-tasks.php?message=$em");
 }
