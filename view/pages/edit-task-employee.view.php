@@ -30,6 +30,10 @@ $task=get_task($id);
               <p><?= $task['description'] ?></p>
             </div>
             <div class="form-group">
+              <h6>Due Date:</h6>
+              <p><?= $task['due_date'] ?></p>
+            </div>
+            <div class="form-group">
               <label for="status">Status</label>
               <select name="status" id="status" class="form-control mb-3">
                 <option value="pending" <?= $task['status']=='pending'?"selected":"" ?>>pending</option>

@@ -30,6 +30,39 @@ function get_all_tasks($pdo){
   return $results;
 }
 
+function get_all_tasks_due_today($pdo){
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `due_date` = CURRENT_DATE ORDER BY `id` DESC");
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  }else{
+    $results=0;
+  }
+  return $results;
+}
+
+function get_all_tasks_overdue($pdo){
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `due_date` < CURRENT_DATE and `due_date`<>'0000-00-00' ORDER BY `id` DESC");
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  }else{
+    $results=0;
+  }
+  return $results;
+}
+
+function get_all_tasks_no_deadline($pdo){
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `due_date` IS NULL OR `due_date`='0000-00-00' ORDER BY `id` DESC");
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  }else{
+    $results=0;
+  }
+  return $results;
+}
+
 function get_task($id){
   global $pdo;
   $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `id`=:id");

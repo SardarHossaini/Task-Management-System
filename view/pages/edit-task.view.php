@@ -51,7 +51,7 @@ $task=get_task($id);
               </select>
             </div>
             <div class="form-group">
-              <label for="title">Due Date</label>
+              <label for="title">Snooze</label>
               <input type="date" name="due_date" class="form-control mb-3" value="<?= $task['due_date'] ?>">
             </div>
             <div class="actions">

@@ -291,3 +291,14 @@ button {
 #manageUser table tr td a {
   padding: 6px 10px !important;
 }
+.fillters a {
+  padding: 5px;
+  text-decoration: none;
+  color: white;
+}
+.fillters .active {
+  padding: 7px;
+  background-color: #127b8e;
+  color: white;
+  border-radius: 5px;
+}
