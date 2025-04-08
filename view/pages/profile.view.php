@@ -22,6 +22,11 @@ $user=get_user_into($id);
           <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
           <strong>Warning!</strong> <?= e($_GET['error']); ?>
         </div>
+      <?php elseif(isset($_REQUEST['message'])): ?>
+        <div class="alert alert-success alert-dismissible mt-2">
+          <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          <strong>Success!</strong> <?= e($_GET['message']); ?>
+        </div>
       <?php endif; ?>
         <form action="../../Model/profile.model.php?<?= http_build_query(['id'=>$id]) ?>" method="post">
           
@@ -39,7 +44,7 @@ $user=get_user_into($id);
             </div>
             <div class="form-group">
               <label for="confirm-passwrod">Confirm Password</label>
-              <input type="confirm-password" name="password" class="form-control mb-3">
+              <input type="password" name="confirm-password" class="form-control mb-3">
             </div>
             <div class="actions">
               <input type="submit" value="Change" class="btn add-btn">
