@@ -1,7 +1,7 @@
 <?php
 
 function get_all_users($pdo){
-  $stsm=$pdo->prepare("SELECT * FROM `users` WHERE `role` = 'employee'");
+  $stsm=$pdo->prepare("SELECT * FROM `users` WHERE `role` = 'employee' ORDER BY `id` DESC");
   $stsm->execute();
   if($stsm->rowCount()>0){
     $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
@@ -20,7 +20,7 @@ function get_user_into($id){
 }
 
 function get_all_tasks($pdo){
-  $stsm=$pdo->prepare("SELECT * FROM `tasks`");
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` ORDER BY `id` DESC");
   $stsm->execute();
   if($stsm->rowCount()>0){
     $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
@@ -44,7 +44,7 @@ function get_task($id){
 }
 function get_all_tasks_by_Id($id){
   global $pdo;
-  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE assigned_to=:id");
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE assigned_to=:id  ORDER BY `id` DESC");
   $stsm->bindValue(':id',$id);
   $stsm->execute();
   if($stsm->rowCount()>0){
