@@ -32,9 +32,9 @@ $task=get_task($id);
             <div class="form-group">
               <label for="status">Status</label>
               <select name="status" id="status" class="form-control mb-3">
-                <option value="pending">pending</option>
-                <option value="in-progress">in-progress</option>
-                <option value="completed">complete</option>
+                <option value="pending" <?= $task['status']=='pending'?"selected":"" ?>>pending</option>
+                <option value="in-progress" <?= $task['status']=='in-progress'?"selected":"" ?>>in-progress</option>
+                <option value="completed" <?= $task['status']=='completed'?"selected":"" ?>>complete</option>
               </select>
             </div>
             <div class="actions">
