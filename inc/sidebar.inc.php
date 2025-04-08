@@ -24,13 +24,13 @@
     <!-- Employee Navigation Bar -->
       <ul>
         <li>
-          <a href="#">
+          <a href="../index.php" class=<?= $active=='index' ? 'active' : "" ?>>
             <i class="fa fa-tachometer" aria-hidden="true"></i>
             <span>Dashboard</span>
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="my-task.php" class=<?= $active=='my-tasks' ? 'active' : "" ?>>
             <i class="fa fa-tasks" aria-hidden="true"></i>
             <span>My Task</span>
           </a>

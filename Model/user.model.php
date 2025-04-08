@@ -29,6 +29,7 @@ function get_all_tasks($pdo){
   }
   return $results;
 }
+
 function get_task($id){
   global $pdo;
   $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `id`=:id");
@@ -40,4 +41,16 @@ function get_task($id){
     $result=0;
   }
   return $result; 
+}
+function get_all_tasks_by_Id($id){
+  global $pdo;
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE assigned_to=:id");
+  $stsm->bindValue(':id',$id);
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $results=$stsm->fetchAll(PDO::FETCH_ASSOC);
+  }else{
+    $results=0;
+  }
+  return $results;
 }
