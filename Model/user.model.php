@@ -29,3 +29,15 @@ function get_all_tasks($pdo){
   }
   return $results;
 }
+function get_task($id){
+  global $pdo;
+  $stsm=$pdo->prepare("SELECT * FROM `tasks` WHERE `id`=:id");
+  $stsm->bindValue(':id',$id);
+  $stsm->execute();
+  if($stsm->rowCount()>0){
+    $result=$stsm->fetch();
+  }else{
+    $result=0;
+  }
+  return $result; 
+}
