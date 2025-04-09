@@ -346,3 +346,49 @@ button {
   display: block;
   color: #fff;
 }
+
+/* Notifications */
+.badge {
+  position: relative;
+  bottom: 12px;
+  right: 13px;
+  border-radius: 10px;
+  padding: 4px 3px;
+}
+.header .notification {
+  position: relative;
+  cursor: pointer;
+}
+.header .notification:hover i {
+  color: #127b8e;
+}
+.notification-bar {
+  display: none;
+  top: 45px;
+  width: 90%;
+  max-width: 300px;
+  position: absolute;
+  right: 10px;
+  background: #eee;
+  padding: 5px;
+  border: 1px solid #262931;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.notification-bar ul {
+  list-style: none;
+  padding: 3px 5px;
+}
+.notification-bar ul li {
+  list-style: none;
+  margin-top: 10px;
+}
+.notification-bar ul li a {
+  text-decoration: none;
+  color: #000;
+}
+.notification-bar ul li:nth-child(even) {
+  background: #fff;
+}
+.open-notification {
+  display: block;
+}

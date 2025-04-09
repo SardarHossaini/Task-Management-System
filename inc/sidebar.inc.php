@@ -6,7 +6,35 @@
       <i id="navbtn" class="fa fa-bars" aria-hidden="true"></i>
     </label>
   </h2>
-  <i class="fa fa-bell" aria-hidden="true"></i>
+  <span class="notification" id="notificationBtn">
+    <i class="fa fa-bell" aria-hidden="true"></i>
+    <span class="badge bg-danger">10</span>
+  </span>
+  <div class="notification-bar card" id="notificationBar">
+    <ul>
+      <li>
+        <a href="">
+          <mark>New Task Assgined:</mark> 'Customer Feedback servey Analysis' has been assigne to you. Please review and start working on it. <br>
+          <small>Apr, 08, 2025</small>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <script>
+    var openNotification= false;
+    const notification=()=>{
+      let notificationBar=document.querySelector("#notificationBar");
+      if(openNotification){
+        notificationBar.classList.remove("open-notification");
+        openNotification=false;
+      }else{
+        notificationBar.classList.add("open-notification");
+        openNotification=true;
+      }
+    }
+    let notificationBtn=document.querySelector("#notificationBtn");
+    notificationBtn.addEventListener('click',notification);
+  </script>
 </header>
 <!-- MARK: Body -->
 <input type="checkbox" id="checkbox" />
