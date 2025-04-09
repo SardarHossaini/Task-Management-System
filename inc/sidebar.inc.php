@@ -1,3 +1,8 @@
+<?php
+  // require __DIR__."/db-connect.inc.php";
+  // $tasks=get_all_tasks_by_Id($_SESSION['id']);
+  // var_dump($tasks);
+?>
 <!-- MARK: Header -->
 <header class="header">
   <h2 class="u-name">
