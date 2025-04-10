@@ -1,7 +1,10 @@
 <?php
+  // var_dump($notifications);
   // require __DIR__."/db-connect.inc.php";
-  // $tasks=get_all_tasks_by_Id($_SESSION['id']);
-  // var_dump($tasks);
+  // require __DIR__."/Model/notification.model.php";
+  // $notifications=get_all_my_notifications($_SESSION['id']);
+  // var_dump($notifications);
+  
 ?>
 <!-- MARK: Header -->
 <header class="header">
