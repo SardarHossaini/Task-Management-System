@@ -24,6 +24,7 @@ if($_SESSION['role']=="admin"){
   $myDueToday=get_my_tasks_due_today($_SESSION['id']);
   $myOverdue=get_my_tasks_overdue($_SESSION['id']);
   $myNoDeadline=get_my_tasks_no_deadline($_SESSION['id']);
+  $count_notification=get_all_my_notifications($_SESSION['id'])==0?0:count(get_all_my_notifications($_SESSION['id']));
 }
 ?>
 
@@ -109,7 +110,7 @@ if($_SESSION['role']=="admin"){
           <div class="dashboard-item col-6 col-md-4 col-lg-3">
             <div class="iner">
               <i class="fa fa-bell"></i>
-              <span>5 Notifications</span>
+              <span><?= $count_notification ?> Notifications</span>
             </div>
           </div>
           <div class="dashboard-item col-6 col-md-4 col-lg-3">

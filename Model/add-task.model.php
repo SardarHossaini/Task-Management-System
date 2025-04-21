@@ -16,6 +16,15 @@ if(!empty($title) && !empty($description) && !empty($assigned_to)){
   $stsm->bindValue(":assigned_to",$assigned_to);
   $stsm->bindValue(":due_date",$due_date);
   $stsm->execute();
+
+  $message="'$title' has been assigne to you. Please review and start working on it.";
+  $stsm2=$pdo->prepare("INSERT INTO `notifications` (`message`,`recipient`,`type`,`date`) VALUE(:message,:recipient,:type,:date)");
+  $stsm2->bindValue(':message',$message);
+  $stsm2->bindValue(':recipient',$assigned_to);
+  $stsm2->bindValue(':type','New Task Assigned');
+  $stsm2->bindValue(':date',date("m/d/y"));
+  $stsm2->execute();
+
   $em="user added successfully";
   header("Location:../create-task.php?message=$em");
 }elseif(empty($title)){

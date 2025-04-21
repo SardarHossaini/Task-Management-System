@@ -1,11 +1,4 @@
-<?php
-  // var_dump($notifications);
-  // require __DIR__."/db-connect.inc.php";
-  // require __DIR__."/Model/notification.model.php";
-  // $notifications=get_all_my_notifications($_SESSION['id']);
-  // var_dump($notifications);
-  
-?>
+
 <!-- MARK: Header -->
 <header class="header">
   <h2 class="u-name">
@@ -16,7 +9,7 @@
   </h2>
   <span class="notification" id="notificationBtn">
     <i class="fa fa-bell" aria-hidden="true"></i>
-    <span class="badge bg-danger">10</span>
+    <span class="badge bg-danger">5</span>
   </span>
   <div class="notification-bar card" id="notificationBar">
     <ul>
