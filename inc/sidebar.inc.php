@@ -1,4 +1,3 @@
-
 <!-- MARK: Header -->
 <header class="header">
   <h2 class="u-name">
@@ -9,7 +8,7 @@
   </h2>
   <span class="notification" id="notificationBtn">
     <i class="fa fa-bell" aria-hidden="true"></i>
-    <span class="badge bg-danger">5</span>
+    <span class="badge bg-danger"><?= $notifications ==0 ? 0 : count($notifications) ?></span>
   </span>
   <div class="notification-bar card" id="notificationBar">
     <ul>

@@ -5,8 +5,7 @@ ob_start();
 require __DIR__."/../../inc/sidebar.inc.php";
 $navContant=ob_get_clean();
 
-require __DIR__."/../../Model/notification.model.php";
-$notifications=get_all_my_notifications($_SESSION['id']);
+
 
 ?>
 
