@@ -11,18 +11,21 @@
     <span class="badge bg-danger"><?= $notifications ==0 ? 0 : count($notifications) ?></span>
   </span>
   <?php if(!empty($notifications)): ?>
-    <?php foreach($notifications as $notification): ?>
-      <div class="notification-bar card" id="notificationBar">
+   <div class="notification-bar card" id="notificationBar">
         <ul>
+    <?php foreach($notifications as $notification): ?>
+      
           <li>
             <a href="">
               <mark><?= $notification['type'] ?></mark> <?= $notification['message'] ?> <br>
               <small><?= $notification['date']?></small>
             </a>
           </li>
-        </ul>
-      </div>
+        
+      
     <?php endforeach; ?>
+    </ul>
+      </div>
   <?php else: ?>
     <div class="notification-bar card" id="notificationBar">
         <p>Not Notification yet</p>
