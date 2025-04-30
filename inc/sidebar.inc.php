@@ -10,16 +10,26 @@
     <i class="fa fa-bell" aria-hidden="true"></i>
     <span class="badge bg-danger"><?= $notifications ==0 ? 0 : count($notifications) ?></span>
   </span>
-  <div class="notification-bar card" id="notificationBar">
-    <ul>
-      <li>
-        <a href="">
-          <mark>New Task Assgined:</mark> 'Customer Feedback servey Analysis' has been assigne to you. Please review and start working on it. <br>
-          <small>Apr, 08, 2025</small>
-        </a>
-      </li>
-    </ul>
-  </div>
+  <?php if(!empty($notifications)): ?>
+    <?php foreach($notifications as $notification): ?>
+      <div class="notification-bar card" id="notificationBar">
+        <ul>
+          <li>
+            <a href="">
+              <mark><?= $notification['type'] ?></mark> <?= $notification['message'] ?> <br>
+              <small><?= $notification['date']?></small>
+            </a>
+          </li>
+        </ul>
+      </div>
+    <?php endforeach; ?>
+  <?php else: ?>
+    <div class="notification-bar card" id="notificationBar">
+        <p>Not Notification yet</p>
+      </div>
+  <?php endif; ?>
+  
+  
   <script>
     var openNotification= false;
     const notification=()=>{

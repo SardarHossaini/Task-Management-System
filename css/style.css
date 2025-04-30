@@ -392,3 +392,8 @@ button {
 .open-notification {
   display: block;
 }
+.notification-bar p {
+  color: black;
+  padding-left: 10px;
+  padding-top: 15px;
+}
