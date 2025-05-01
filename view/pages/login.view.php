@@ -30,9 +30,9 @@
           </div>
         </div> -->
         <button type="submit">Submit</button>
-        <div class="register">
+        <!-- <div class="register">
           <p>Don't have an account? <a href="../../register.php">Register</a></p>
-        </div>
+        </div> -->
       </form>
     </div>
   </div>

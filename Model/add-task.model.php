@@ -22,7 +22,7 @@ if(!empty($title) && !empty($description) && !empty($assigned_to)){
   $stsm2->bindValue(':message',$message);
   $stsm2->bindValue(':recipient',$assigned_to);
   $stsm2->bindValue(':type','New Task Assigned');
-  $stsm2->bindValue(':date',date("m/d/y"));
+  $stsm2->bindValue(':date',$due_date);
   $stsm2->execute();
 
   $em="user added successfully";
